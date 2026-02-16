@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "input",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "5ef886f3-379f-4b76-916c-8a4a393e89b7",
+            "actions": [
+                {
+                    "name": "salto",
+                    "type": "Button",
+                    "id": "88c27f6b-485c-4320-9a6a-143f2699f36e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "2242394d-c474-452a-89f1-f375ea6ed605",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "salto",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "941a7e6c-8f8a-423d-bb5c-006b97dfb48d",
+                    "path": "<Touchscreen>/Press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "salto",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

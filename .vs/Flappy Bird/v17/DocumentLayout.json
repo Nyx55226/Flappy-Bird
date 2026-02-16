@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|c:\\users\\nyx\\documents\\unity\\flappy bird\\assets\\script\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\assets\\script\\ostacoliscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ostacoliscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\assets\\script\\ostacolimovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ostacolimovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\assets\\script\\changescena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\changescena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\assets\\script\\punteggioscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\punteggioscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\assets\\script\\movementt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071E10C7-98A1-E18C-E3D1-1B0603687006}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\movementt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "changeScena.cs",
+              "DocumentMoniker": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\changeScena.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\changeScena.cs",
+              "ToolTip": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\changeScena.cs",
+              "RelativeToolTip": "Assets\\Script\\changeScena.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T15:51:08.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "punteggioscript.cs",
+              "DocumentMoniker": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\punteggioscript.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\punteggioscript.cs",
+              "ToolTip": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\punteggioscript.cs",
+              "RelativeToolTip": "Assets\\Script\\punteggioscript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:52:30.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ostacolimovement.cs",
+              "DocumentMoniker": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\ostacolimovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ostacolimovement.cs",
+              "ToolTip": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\ostacolimovement.cs",
+              "RelativeToolTip": "Assets\\Script\\ostacolimovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:44:31.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ostacoliscript.cs",
+              "DocumentMoniker": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\ostacoliscript.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ostacoliscript.cs",
+              "ToolTip": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\ostacoliscript.cs",
+              "RelativeToolTip": "Assets\\Script\\ostacoliscript.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwEAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:30:08.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "player.cs",
+              "DocumentMoniker": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\player.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\player.cs",
+              "ToolTip": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\player.cs",
+              "RelativeToolTip": "Assets\\Script\\player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:43:13.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "movementT.cs",
+              "DocumentMoniker": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\movementT.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\movementT.cs",
+              "ToolTip": "C:\\Users\\Nyx\\Documents\\unity\\Flappy Bird\\Assets\\Script\\movementT.cs",
+              "RelativeToolTip": "Assets\\Script\\movementT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:35:58.808Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
